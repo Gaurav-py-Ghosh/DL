@@ -1,0 +1,8 @@
+path: Data
+train: train/train/images
+val: val/val/images
+test: test/test/images
+names:
+  0: abiotic
+  1: insect
+  2: disease
